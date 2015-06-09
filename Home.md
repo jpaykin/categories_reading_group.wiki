@@ -6,8 +6,8 @@ Here we will be putting information about the UPenn category theory reading grou
 * 5/26--Leo--Chapter 1 of Steve Awodey's Category Theory
 * 6/2--Jennifer--Chapter 1 cont.
 * 6/9--William--Chapter 1 cont.
-* 6/16--Dmitri
-* 6/23--
+* 6/16--
+* 6/23--Dmitri
 * 6/30--Antal
 * 7/7--Matt
 * 7/14--Arthur
